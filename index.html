@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090812">
+  <title>InstaScope — Inteligência para perfis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">◎</span><span>Insta<span class="brand-accent">Scope</span></span></a>
+    <div class="top-status"><span class="status-dot"></span><span id="connectionText">Sistema inicializando</span></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-line"></span> SOCIAL INTELLIGENCE PLATFORM</div>
+      <h1>Enxergue além do <span>perfil.</span></h1>
+      <p class="hero-copy">Transforme dados públicos disponíveis em insights claros sobre presença, conteúdo e desempenho no Instagram.</p>
+      <form id="searchForm" class="search-panel">
+        <div class="search-icon">⌕</div>
+        <div class="search-input-wrap"><label for="username">PERFIL DO INSTAGRAM</label><input id="username" maxlength="30" placeholder="Digite um @usuário" autocomplete="off" required></div>
+        <button id="searchButton" type="submit">Analisar perfil <span>↗</span></button>
+      </form>
+      <p class="search-note"> <span>ⓘ</span> Consulta limitada aos dados que a API oficial da Meta disponibiliza.</p>
+    </section>
+
+    <section id="message" class="message hidden" role="status"></section>
+
+    <section id="results" class="results hidden">
+      <div class="section-heading"><div><div class="eyebrow">VISÃO GERAL</div><h2>Resumo do perfil</h2></div><span class="source-pill" id="sourceLabel">Fonte oficial</span></div>
+      <div class="profile-card">
+        <div class="profile-main"><div class="avatar" id="avatar">◎</div><div><h3 id="displayName">—</h3><p id="handle">@—</p><p id="bio" class="bio"></p></div></div>
+        <a id="profileLink" class="outline-link" target="_blank" rel="noreferrer">Abrir Instagram ↗</a>
+      </div>
+      <div class="metrics">
+        <article class="metric-card"><span>SEGUIDORES</span><strong id="followers">—</strong><small>Dados disponibilizados pela Meta</small></article>
+        <article class="metric-card"><span>SEGUINDO</span><strong id="following">—</strong><small>Dados disponibilizados pela Meta</small></article>
+        <article class="metric-card"><span>PUBLICAÇÕES</span><strong id="posts">—</strong><small>Total informado pela API</small></article>
+      </div>
+      <div class="content-heading"><div><div class="eyebrow">CONTEÚDO RECENTE</div><h2>Publicações</h2></div><span id="postCount" class="muted"></span></div>
+      <div id="mediaGrid" class="media-grid"></div>
+      <section class="analysis-card"><div><div class="eyebrow">INSIGHTS COM IA</div><h2>Leitura inteligente</h2><p>Uma análise textual baseada somente nos dados recebidos da API.</p></div><button id="analyzeButton" class="secondary-button">Gerar análise ✦</button><div id="analysisOutput" class="analysis-output hidden"></div></section>
+      <p class="disclaimer">Os dados podem estar incompletos ou indisponíveis. A API oficial não permite consultar qualquer conta pessoal, conteúdo privado ou listas completas de seguidores.</p>
+    </section>
+
+    <section class="feature-row">
+      <div><span class="feature-icon">⌁</span><div><strong>Dados com origem</strong><p>Sem métricas inventadas.</p></div></div>
+      <div><span class="feature-icon">✧</span><div><strong>Insights objetivos</strong><p>IA como apoio, não como fonte de dados.</p></div></div>
+      <div><span class="feature-icon">◈</span><div><strong>Privacidade respeitada</strong><p>Sem acesso a perfis privados.</p></div></div>
+    </section>
+  </main>
+  <footer><span class="brand small"><span class="brand-mark">◎</span> Insta<span class="brand-accent">Scope</span></span><span>Ferramenta independente. Não afiliada à Meta.</span></footer>
+  <script src="/app.js"></script>
+</body></html>
